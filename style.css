@@ -1,0 +1,61 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f4f7f6; /* Soft light gray background */
+  color: #333333; /* Darker text for better readability */
+  line-height: 1.6;
+}
+
+/* Header Styling */
+header {
+  background-color: #1a365d; /* Professional Deep Blue */
+  color: #ffffff;
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom: 5px solid #2b6cb0;
+}
+
+header h1 {
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Main Content Area */
+.content {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.content p {
+  font-size: 20px;
+  color: #4a5568;
+  margin-bottom: 30px;
+}
+
+/* Image Styling */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer (Added for future use) */
+footer {
+  background-color: #1a365d;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  font-size: 14px;
+}
